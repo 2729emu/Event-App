@@ -274,3 +274,35 @@ button:hover {
     padding: 22px;
   }
 }
+body {
+  background: #F2EBDD;
+  color: #29372D;
+}
+
+.navbar {
+  background: #244B3A;
+}
+
+.navbar .logo,
+.nav-links a {
+  color: #F2EBDD;
+}
+
+.nav-links a.active {
+  color: #C7D9BD;
+}
+
+.event-card,
+.details-card,
+.event-form {
+  background: #FFFDF7;
+}
+
+.event-category {
+  background: #E4EBDD;
+  color: #244B3A;
+}
+
+.event-form button {
+  background: #244B3A;
+}
