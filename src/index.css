@@ -219,3 +219,58 @@ body {
   cursor: pointer;
   margin-top: 15px;
 }
+/* General improvements */
+button,
+input,
+textarea,
+select {
+  font-family: inherit;
+}
+
+button:hover {
+  opacity: 0.9;
+}
+
+.event-card {
+  min-width: 0;
+}
+
+.event-content h3 {
+  overflow-wrap: anywhere;
+}
+
+/* Mobile responsiveness */
+@media (max-width: 600px) {
+  .navbar {
+    padding: 18px 5%;
+    flex-direction: column;
+    gap: 15px;
+  }
+
+  .nav-links {
+    width: 100%;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 15px;
+  }
+
+  .page {
+    padding: 30px 5%;
+  }
+
+  .page h1 {
+    font-size: 26px;
+  }
+
+  .event-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .event-form {
+    padding: 20px;
+  }
+
+  .details-card {
+    padding: 22px;
+  }
+}
