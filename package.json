@@ -1,22 +1,19 @@
 {
   "name": "event-app",
   "version": "1.0.0",
-  "description": "",
-  "main": "index.js",
+  "private": true,
+  "type": "module",
   "scripts": {
-  "dev": "vite",
-  "build": "vite",
-  "preview": "vite preview"
-}
-  "keywords": [],
-  "author": "",
-  "license": "ISC",
+    "dev": "vite",
+    "build": "vite",
+    "preview": "vite preview"
+  },
   "dependencies": {
-    "react": "^18.2.0",
-    "react-dom": "^18.2.0",
-    "react-router-dom": "^6.30.6"
+    "react": "18.2.0",
+    "react-dom": "18.2.0",
+    "react-router-dom": "^6.0.0"
   },
   "devDependencies": {
-    "vite": "^4.5.5"
+    "vite": "4.5.5"
   }
 }
