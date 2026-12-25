@@ -1,24 +1,25 @@
-
 import React from 'react';
+import { Link } from 'react-router-dom';
 
 function EventCard({ event }) {
   return (
-    <div className="event-card">
-      <div className="event-category">
-        {event.category}
-      </div>
+    <Link to={`/events/${event.id}`} className="event-card-link">
+      <div className="event-card">
+        <div className="event-category">{event.category}</div>
 
-      <div className="event-content">
-        <h3>{event.title}</h3>
+        <div className="event-content">
+          <h3>{event.title}</h3>
+          <p>{event.description}</p>
 
-        <p>{event.description}</p>
+          <div className="event-info">
+            <span>Date:{event.date}</span>
+            <span>Location:{event.location}</span>
+          </div>
 
-        <div className="event-info">
-          <span>{event.date}</span>
-          <span>{event.location}</span>
+          <p className="view-details">View Details →</p>
         </div>
       </div>
-    </div>
+    </Link>
   );
 }
 
