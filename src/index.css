@@ -1,3 +1,4 @@
+
 * {
   margin: 0;
   padding: 0;
@@ -8,4 +9,66 @@ body {
   font-family: Arial, sans-serif;
   background: #f5f6fa;
   color: #222;
+}
+
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 20px 8%;
+  background: white;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+}
+
+.logo {
+  font-size: 24px;
+  font-weight: bold;
+  color: #635bdb;
+  text-decoration: none;
+}
+
+.nav-links {
+  display: flex;
+  gap: 25px;
+}
+
+.nav-links a {
+  text-decoration: none;
+  color: #555;
+  font-weight: 500;
+}
+
+.nav-links a.active {
+  color: #635bdb;
+  font-weight: bold;
+}
+
+.page {
+  padding: 60px 8%;
+}
+
+.page h1 {
+  margin-bottom: 15px;
+  font-size: 32px;
+}
+
+.page p {
+  color: #666;
+  line-height: 1.6;
+}
+
+@media (max-width: 600px) {
+  .navbar {
+    padding: 18px 5%;
+    flex-direction: column;
+    gap: 18px;
+  }
+
+  .nav-links {
+    gap: 18px;
+  }
+
+  .page {
+    padding: 35px 5%;
+  }
 }
