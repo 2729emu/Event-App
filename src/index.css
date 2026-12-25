@@ -174,3 +174,48 @@ body {
   text-decoration: none;
   font-weight: bold;
 }
+.event-form {
+  max-width: 600px;
+  background: white;
+  padding: 30px;
+  margin-top: 30px;
+  border-radius: 12px;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.event-form label {
+  font-weight: bold;
+  margin-top: 8px;
+}
+
+.event-form input,
+.event-form textarea,
+.event-form select {
+  padding: 12px;
+  border: 1px solid #ddd;
+  border-radius: 6px;
+  font-size: 15px;
+  width: 100%;
+}
+
+.event-form textarea {
+  min-height: 110px;
+  resize: vertical;
+}
+
+.event-form small {
+  color: red;
+}
+
+.event-form button {
+  background: #635bdb;
+  color: white;
+  border: none;
+  padding: 13px;
+  border-radius: 6px;
+  font-size: 16px;
+  cursor: pointer;
+  margin-top: 15px;
+}

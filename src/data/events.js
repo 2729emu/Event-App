@@ -51,8 +51,13 @@ const events = [
 ];
 
 export async function getEvents() {
-  // Simulate an API request for our local sample data
   return new Promise((resolve) => {
-    setTimeout(() => resolve(events), 500);
+    setTimeout(() => {
+      const savedEvents = JSON.parse(
+        localStorage.getItem('events') || '[]'
+      );
+
+      resolve([...savedEvents, ...events]);
+    }, 500);
   });
 }
