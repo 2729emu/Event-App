@@ -1,4 +1,3 @@
-
 import React, { useState, useEffect } from 'react';
 import { getEvents } from '../data/events';
 import EventCard from '../components/EventCard';
@@ -14,7 +13,8 @@ function Home() {
         const data = await getEvents();
         setEvents(data);
       } catch (err) {
-        setError('Something went wrong while loading events.');
+        console.error('API Error:', err);
+        setError(err.message);
       } finally {
         setLoading(false);
       }
@@ -23,17 +23,9 @@ function Home() {
     loadEvents();
   }, []);
 
-  if (loading) {
-    return <div className="page">Loading events...</div>;
-  }
-
-  if (error) {
-    return <div className="page">{error}</div>;
-  }
-
-  if (events.length === 0) {
-    return <div className="page">No events available.</div>;
-  }
+  if (loading) return <div className="page">Loading events...</div>;
+  if (error) return <div className="page">{error}</div>;
+  if (events.length === 0) return <div className="page">No events available.</div>;
 
   return (
     <div className="page">

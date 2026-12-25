@@ -13,9 +13,9 @@ function EventDetails() {
     async function loadEvent() {
       try {
         const events = await getEvents();
-        const selectedEvent = events.find(
-          (item) => item.id === Number(id)
-        );
+       const selectedEvent = events.find(
+  (item) => String(item.id) === String(id)
+);
 
         setEvent(selectedEvent || null);
       } catch (err) {
